@@ -3,7 +3,7 @@ import axios from 'axios';
 // In development, Vite proxy forwards /api and /uploads to localhost:5000.
 // In production, set VITE_API_BASE_URL env variable to your deployed backend URL.
 // BACKEND_URL is intentionally empty in dev so relative /uploads paths work via proxy.
-const BACKEND_URL = import.meta.env.VITE_API_BASE_URL || '';
+const BACKEND_URL = "https://blog-editor-backend-3.onrender.com";
 
 const api = axios.create({
   baseURL: import.meta.env.VITE_API_BASE_URL ? `${import.meta.env.VITE_API_BASE_URL}/api` : '/api',
